@@ -9,5 +9,5 @@ link: "https://www.sigmaxi.org/"
 link_label: "About Sigma Xi"
 image: ""
 image_alt: ""
-pdf: ""
+pdf: "/assets/uploads/sigma-xi-certificate.pdf.pdf"
 ---
