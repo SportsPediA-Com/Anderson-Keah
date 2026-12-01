@@ -105,4 +105,17 @@ footer .btn.solid{background:var(--mint);border-color:var(--mint);color:var(--in
 header.top{position:static}
 footer h2,.single h1{font-size:36px}
 }
-   header.top{position:static}
+
+[hidden]{display:none !important}
+header.top{position:static}
+/* Hero photo collage */
+.hero{grid-template-columns:1.2fr 1fr}
+.mosaic{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.mosaic figure{position:relative;margin:0;overflow:hidden;background:var(--tint)}
+.mosaic img{width:100%;height:100%;object-fit:cover;display:block}
+.m-main{grid-column:1/-1;aspect-ratio:4/3}
+.m-tile{aspect-ratio:1/1;margin-top:-40px;border:5px solid var(--ground);box-shadow:0 10px 24px rgba(19,32,27,.2)}
+.m-tile:nth-child(odd){margin-top:-22px}
+.mosaic figcaption{position:absolute;left:0;bottom:0;background:var(--ink);color:#fff;font:500 11px/1 'IBM Plex Mono',monospace;letter-spacing:.06em;text-transform:uppercase;padding:6px 8px}
+.m-main figcaption{top:0;bottom:auto}
+@media (max-width:900px){.hero{grid-template-columns:1fr}.mosaic{gap:6px}.m-tile{border-width:3px;margin-top:-24px}.m-tile:nth-child(odd){margin-top:-12px}}
