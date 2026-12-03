@@ -4,7 +4,7 @@ title: "Credit for Prior Learning in Engineering for Non-Degree Technicians: A
 kind: Paper
 date: 2026-06-01
 date_label: "2026"
-venue: Presented at the 2026 ASEE Annual Conference & Exposition
+venue: "2026 ASEE Annual Conference & Exposition, Two-Year College Division"
 authors: Keah, A., Berhane, B., & Adeniranye, D. I.
 image: /assets/uploads/WhatsApp Image 2026-10-23 at 5.04.16 AM.jpeg
 pdf: /assets/uploads/credit-for-prior-learning-in-engineering-for-non-degree-technicians-a-comparative-policy-analysis-of-technician-to-engineering-pathways
