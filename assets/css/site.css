@@ -173,3 +173,7 @@ footer .lede{color:var(--dark-ink);margin-top:20px}
 @media (max-width:1000px){.stats{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:900px){.areas{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.stats .n{font-size:44px}.journey li{grid-template-columns:1fr;gap:2px}.sec-h,.g2 .kicker+h2{font-size:30px}}
 .mission-photo{display:block;width:100%;max-width:300px;margin-top:28px;aspect-ratio:4/5;object-fit:cover}
+#about{padding:64px 0}
+#about .mission-photo{max-width:220px;aspect-ratio:1/1;object-position:center 30%;margin-top:20px}
+#about .prose{font-size:18px;gap:16px}
+@media (max-width:900px){#about{padding:48px 0}}
