@@ -172,3 +172,4 @@ background:radial-gradient(circle at 14% 78%,rgba(233,180,76,.16),transparent 22
 footer .lede{color:var(--dark-ink);margin-top:20px}
 @media (max-width:1000px){.stats{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:900px){.areas{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.stats .n{font-size:44px}.journey li{grid-template-columns:1fr;gap:2px}.sec-h,.g2 .kicker+h2{font-size:30px}}
+.mission-photo{display:block;width:100%;max-width:300px;margin-top:28px;aspect-ratio:4/5;object-fit:cover}
