@@ -4,8 +4,8 @@ layout: default
 {% assign img = page.image | default: "" | strip %}
 <article class="single">
 <div class="wrap narrow">
-<p><a class="back" href="{{ '/#activity' | relative_url }}">← All activity</a></p>
-<div class="meta">{% include kind.html k=page.kind %} · {% include when.html p=page %}</div>
+<p><a class="back" href="{% if page.category and page.category != '' %}{{ '/#publications' | relative_url }}{% else %}{{ '/#news' | relative_url }}{% endif %}">{% if page.category and page.category != '' %}← All publications{% else %}← All news and activity{% endif %}</a></p>
+<div class="meta">{% if page.category and page.category != "" %}{{ page.category }}{% if page.status %} · {{ page.status }}{% endif %}{% else %}{% include kind.html k=page.kind %}{% endif %} · {% include when.html p=page %}</div>
 <h1>{{ page.title | escape }}</h1>
 {% if page.authors and page.authors != "" %}<p class="venue">{{ page.authors | escape }}</p>{% endif %}
 {% if page.venue and page.venue != "" %}<p class="venue">{{ page.venue | escape }}</p>{% endif %}
@@ -14,3 +14,8 @@ layout: default
 {% include links.html p=page %}
 </div>
 </article>
+{% if page.category == "Conference Papers" or page.category == "Book Chapters" or page.category == "Journal Articles" %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":{{ page.title | jsonify }},"author":{{ page.authors | jsonify }},"datePublished":"{{ page.date | date: '%Y' }}","isPartOf":{{ page.venue | jsonify }}{% if page.link and page.link != "" %},"url":{{ page.link | jsonify }}{% endif %},"description":{{ page.summary | default: "" | jsonify }}}
+</script>
+{% endif %}

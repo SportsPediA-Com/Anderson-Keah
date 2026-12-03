@@ -1,0 +1,83 @@
+---
+layout: default
+title: Academic CV
+description: Academic curriculum vitae of Anderson Keah, Sr., PMP, doctoral researcher in Engineering and Computing Education at Florida International University.
+permalink: /cv/
+---
+{% assign cv = site.data.profile.cv | default: "" | strip %}
+<article class="cvpage">
+<div class="wrap narrow">
+<p class="eyebrow">Academic CV</p>
+<h1>Anderson Keah, Sr., PMP®</h1>
+<p class="cv-contact">Engineering &amp; Computing Education · Florida International University · Miami, FL<br><a href="mailto:{{ site.email }}">{{ site.email }}</a> · <a href="{{ site.linkedin }}">LinkedIn</a> · <a href="{{ site.orcid }}">ORCID</a></p>
+{% if cv != "" %}<p><a class="btn solid" href="{{ cv | relative_url }}" download>Download CV (PDF)</a></p>{% endif %}
+
+<h2>Education</h2>
+<ul class="cv-list">
+<li><strong>Ph.D., Engineering and Computing Education</strong> (in progress), Florida International University</li>
+<li><strong>M.S., Environmental Engineering</strong> (in progress), Florida International University</li>
+<li><strong>MBA, Project Management</strong>, University of Zambia, 2023</li>
+<li><strong>B.Sc., Mining Engineering</strong>, University of Liberia, 2018</li>
+</ul>
+
+<h2>Certifications</h2>
+<ul class="cv-list">
+<li><strong>Project Management Professional (PMP®)</strong>, Project Management Institute</li>
+<li><strong>PMI Authorized Training Partner Instructor</strong>, Project Management Institute</li>
+<li><strong>Advanced TVET Teacher Training Certificate</strong>, Booker Washington Institute, Liberia, 2024</li>
+<li><strong>Craft Certificate in Machining</strong>, Mopani Central Training Center, Zambia, 2022</li>
+</ul>
+
+<h2>Research Experience</h2>
+<ul class="cv-list">
+<li><strong>Graduate Research Assistant</strong>, Florida International University, 2025–present. Comparative Credit for Prior Learning policy analysis across ABET-accredited programs; coding frameworks, cross-case matrices, and research syntheses; contributions to three NSF proposals on pathways for technicians.</li>
+</ul>
+
+<h2>Publications</h2>
+<ol class="cv-list">
+{% for p in site.posts %}{% if p.category == "Conference Papers" or p.category == "Book Chapters" or p.category == "Journal Articles" %}
+<li>{{ p.authors | escape }} ({% include when.html p=p %}). <a href="{{ p.url | relative_url }}">{{ p.title | escape }}</a>. {{ p.venue | escape }}{% if p.status %} <em>[{{ p.status }}]</em>{% endif %}</li>
+{% endif %}{% endfor %}
+</ol>
+
+<h2>Presentations</h2>
+<ol class="cv-list">
+{% for p in site.posts %}{% if p.category == "Conference Presentations" or p.category == "Invited Talks" %}
+<li>{{ p.authors | escape }} ({% include when.html p=p %}). <a href="{{ p.url | relative_url }}">{{ p.title | escape }}</a>. {{ p.venue | escape }}</li>
+{% endif %}{% endfor %}
+</ol>
+
+<h2>Research in Progress</h2>
+<ul class="cv-list">
+{% for p in site.posts %}{% if p.category == "Research in Progress" %}<li>{{ p.authors | escape }} {{ p.title | escape }}. {{ p.venue | escape }} <em>[{{ p.status }}]</em></li>{% endif %}{% endfor %}
+{% for r in site.data.inprogress %}<li>{{ r.authors }} {{ r.title }}. {{ r.venue }} <em>[{{ r.status }}]</em></li>{% endfor %}
+</ul>
+
+<h2>Teaching Experience</h2>
+<ul class="cv-list">
+<li><strong>Teaching Assistant</strong>, EGS 2053 Foundations of Interdisciplinary Engineering, Florida International University, Fall 2026</li>
+<li><strong>Guest session</strong>, Project management and teams, EGN 1008C Introduction to Engineering, Florida International University</li>
+<li><strong>TVET Trainer</strong>, Monrovia Vocational Training Center, Liberia, 2023–2025</li>
+<li><strong>Instructor</strong>, Monrovia College of Industrial &amp; Vocational Institute, Liberia, 2019–2024</li>
+<li><strong>PMI Authorized Training Partner Instructor</strong></li>
+</ul>
+
+<h2>Professional Experience</h2>
+<ul class="cv-list">
+<li><strong>Program Coordinator</strong>, Lutheran Church in Liberia (EpiC/PEPFAR), 2024–2025</li>
+<li><strong>Program and MEAL Officer</strong>, Rural Integrated Center for Community Empowerment, Liberia, 2023–2024</li>
+</ul>
+
+<h2>Grant Development</h2>
+<ul class="cv-list">
+<li>Contributed literature syntheses, background sections, and research design support to three National Science Foundation proposals on engineering pathways for technicians and other nontraditional learners.</li>
+</ul>
+
+<h2>Service and Memberships</h2>
+<ul class="cv-list">
+<li><strong>Peer Reviewer</strong>, American Society for Engineering Education: 8 paper reviews for the 2026 and 2027 ASEE Annual Conferences (ERM and COMMENG Divisions) and the 2027 ASEE Southeastern Section Conference</li>
+<li><strong>Vice President for Membership</strong>, PMI Liberia Chapter</li>
+<li><strong>Associate Member</strong>, Sigma Xi, The Scientific Research Honor Society, elected 2026</li>
+</ul>
+</div>
+</article>

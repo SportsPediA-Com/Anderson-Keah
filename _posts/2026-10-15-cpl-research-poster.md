@@ -8,6 +8,8 @@ venue: "Research poster session, Florida International University"
 image: "/assets/uploads/poster-main.jpg"
 image_alt: "Anderson Keah standing beside his research poster on Credit for Prior Learning in engineering"
 summary: "Poster presentation of the comparative CPL policy analysis of 10 ABET-accredited programs, headlined by the 0-of-10 finding."
+category: "Conference Presentations"
+status: "Presented"
 ---
 I presented our comparative policy analysis of technician-to-engineering pathways in 10 ABET-accredited programs as a research poster. The headline finding: **0 of 10** institutions publish guaranteed, major-applicable Credit for Prior Learning pathways for any technician-relevant evidence type. Where credit is recognized, it is routed through petitions, electives, or unspecified processes.
 

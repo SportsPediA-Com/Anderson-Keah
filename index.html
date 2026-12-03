@@ -1,120 +1,272 @@
 ---
 layout: default
 ---
-{% assign hs = site.data.profile.headshot | default: "" | strip %}
 {% assign cv = site.data.profile.cv | default: "" | strip %}
-<section class="cover" id="top">
-<div class="wrap cover-in">
-<div class="cover-text">
-<p class="kicker">Anderson Keah, Sr. · Engineering Education Researcher · Florida International University</p>
-<h1>Opening the road from technician to engineer.</h1>
-<p class="lede">I study how education systems can recognize what technicians already know, so skilled workers in the United States, Liberia, and beyond can move into engineering degrees without starting over. My work connects Credit for Prior Learning policy, TVET systems, and workforce development, and extends to environmental engineering research on water, trees, and urban climate.</p>
+
+<section class="hero" id="top">
+<div class="wrap hero-grid">
+<div class="hero-text reveal">
+<p class="eyebrow">Anderson Keah, Sr., PMP®</p>
+<p class="roles">Doctoral Researcher <span>|</span> Educator <span>|</span> Engineering &amp; Workforce Development Researcher</p>
+<p class="inst">Florida International University</p>
+<h1>Bridging Technical Education, Engineering, and Workforce Development.</h1>
+<div class="hero-intro">
+<p>My research explores how educational institutions can recognize, integrate, and build upon the knowledge and competencies of skilled technicians to expand pathways into engineering education.</p>
+<p>At the intersection of engineering education, technical and vocational education and training, artificial intelligence, and workforce development, I investigate innovative approaches to recognizing prior learning, advancing educational mobility, and strengthening engineer formation.</p>
+<p>My complementary work in environmental engineering focuses on urban sustainability, green infrastructure, water resources, and climate resilience.</p>
+</div>
 <div class="btns">
-<a class="btn solid" href="#collaborate">Collaborate with me</a>
-<a class="btn" href="{{ site.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>
-{% if cv != "" %}<a class="btn" href="{{ cv | relative_url }}" download>Download CV</a>{% endif %}
+<a class="btn solid" href="#research">Explore My Research</a>
+<a class="btn" href="{% if cv != '' %}{{ cv | relative_url }}{% else %}{{ '/cv/' | relative_url }}{% endif %}">View Academic CV</a>
+<a class="btn ghost" href="#contact">Collaborate With Me</a>
 </div>
+{% include social.html %}
 </div>
-<img class="cover-strip" src="{{ '/assets/uploads/hero-strip.png' | relative_url }}" alt="Research poster: TVET to technician, an AI credit agent that maps technical skills to engineering learning outcomes, and sap flow measurement of evapotranspiration and groundwater">
-<img class="cover-portrait" src="{{ '/assets/uploads/hero-circle.png' | relative_url }}" alt="Anderson Keah, Sr.">
-</div>
-</section>
-
-<section id="about" aria-labelledby="mission-h">
-<div class="wrap g2">
-<div><p class="kicker">Research mission</p><h2 id="mission-h">Skilled workers are an untapped engineering talent pipeline.</h2></div>
-<div class="prose">
-<p>Technicians build, maintain, and troubleshoot the systems engineers design. Yet when they pursue an engineering degree, their hands-on expertise rarely counts toward it.</p>
-<p>In a comparative analysis of Credit for Prior Learning policies at ABET-accredited engineering programs, I found a <strong>recognition–applicability gap</strong>: none of the institutions examined published major-course equivalencies for technician-relevant learning.</p>
-<p>My research asks how institutions can close that gap fairly and rigorously, widening access for technicians, women, and other underrepresented learners while strengthening the engineering workforce.</p>
-</div>
+<figure class="portrait reveal">
+<img src="{{ '/assets/uploads/hero-portrait-attire.jpg' | relative_url }}" alt="Anderson Keah, Sr., in traditional West African attire" width="800" height="1000">
+</figure>
 </div>
 </section>
 
-<section class="dark impact" aria-label="Impact highlights">
+<section id="about" class="sec">
+<div class="wrap two">
+<div class="sec-head reveal"><p class="eyebrow">About</p><h2>From the workshop floor to engineering education research</h2></div>
+<div class="prose reveal">
+<p>I am a PhD student in Engineering and Computing Education and an MS student in Environmental Engineering at Florida International University, where I work as a Graduate Research Assistant on engineering education research and grant development and support first-year engineering design teaching.</p>
+<p>Before FIU, I spent six years in Liberia teaching physics, mathematics, and machining to technical and vocational learners and leading education, workforce, and health programs. I trained as a mining engineer, earned a craft certificate in machining, and hold an MBA in Project Management and the PMP® credential.</p>
+<p>That path shapes my research. Technicians build, maintain, and troubleshoot the systems engineers design, yet their expertise rarely counts toward an engineering degree. In a comparative analysis of Credit for Prior Learning policies at ABET-accredited programs, I found that none of the institutions examined published major-course equivalencies for technician-relevant learning. My work asks how institutions can close that gap fairly and rigorously.</p>
+</div>
+</div>
+</section>
+
+<section id="research" class="sec tint">
 <div class="wrap">
-<ul class="stats">
-<li><span class="n">6+</span><span class="l">years teaching and leading TVET and workforce programs in Liberia</span></li>
-<li><span class="n">3</span><span class="l">National Science Foundation proposals contributed to on technician pathways</span></li>
-<li><span class="n">2</span><span class="l">ASEE conference papers, presented 2026 and accepted 2027</span></li>
-<li><span class="n">1</span><span class="l">Springer handbook chapter on women in vocational education</span></li>
-<li><span class="n">8</span><span class="l">peer reviews for ASEE national and regional conferences</span></li>
-<li><span class="n">2</span><span class="l">countries in my comparative research: the United States and Liberia</span></li>
+<div class="sec-head center reveal"><p class="eyebrow">Research</p><h2>Research areas</h2></div>
+<div class="cards6">
+<article class="rcard reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9 12 4l10 5-10 5Z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg><h3>Engineering Education and Engineer Formation</h3><p>Exploring alternative pathways into engineering education, educational mobility, and the recognition of technical expertise.</p></article>
+<article class="rcard reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4Z"/></svg><h3>TVET and Workforce Development</h3><p>Investigating technical education systems, workforce preparation, skills recognition, and educational pathways.</p></article>
+<article class="rcard reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg><h3>Artificial Intelligence in Education</h3><p>Exploring AI-enabled competency assessment, curriculum mapping, learning recognition, and educational decision-support systems.</p></article>
+<article class="rcard reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7Z"/><path d="M14 3v5h5M10 14l2 2 4-4"/></svg><h3>Credit for Prior Learning</h3><p>Examining institutional policies, practices, and mechanisms for recognizing learning acquired outside traditional academic environments.</p></article>
+<article class="rcard reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22V12"/><path d="M12 12c-4 0-7-3-7-7 4 0 7 3 7 7Zm0 0c0-4 3-7 7-7 0 4-3 7-7 7Z"/><path d="M5 22h14"/></svg><h3>Environmental Engineering and Sustainability</h3><p>Exploring urban hydrology, water resources, green infrastructure, urban microclimates, and climate resilience.</p></article>
+<article class="rcard reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4M7 13h4M7 17h7"/></svg><h3>Project Management and Sustainable Development</h3><p>Investigating project management competencies, sustainability of development initiatives, and institutional capacity building.</p></article>
+</div>
+</div>
+</section>
+
+<section id="rise" class="sec rise">
+<div class="wrap">
+<div class="two">
+<div class="sec-head reveal"><p class="eyebrow gold">Flagship research initiative</p><h2>RISE</h2><p class="rise-sub">Recognizing, Integrating, and Supporting Engineer Formation through Technician Pathways</p><p class="tagline">Recognizing Technical Expertise. Expanding Engineering Opportunities.</p></div>
+<div class="prose reveal">
+<p>RISE examines the institutional conditions, educational processes, and innovative mechanisms that support the transition of non-degree technicians into undergraduate engineering programs.</p>
+<ul class="pillars">
+<li><span>01</span>Recognition of prior technical learning</li>
+<li><span>02</span>Competency assessment and curriculum alignment</li>
+<li><span>03</span>Institutional policies and educational pathways</li>
+<li><span>04</span>AI-enabled educational decision support</li>
 </ul>
 </div>
-</section>
-
-<section id="research" aria-labelledby="research-h">
-<div class="wrap">
-<p class="kicker">Signature research areas</p>
-<h2 id="research-h" class="sec-h">Four questions that drive my work</h2>
-<div class="areas">
-<article class="area"><div class="mono num">01</div><h3>Credit for Prior Learning in Engineering</h3><dl>
-<dt>Problem</dt><dd>Technicians' workplace and vocational learning seldom translates into engineering course credit.</dd>
-<dt>Question</dt><dd>How do engineering programs assess prior technical learning, and what would a fair, outcome-aligned framework look like?</dd>
-<dt>Impact</dt><dd>My dissertation is developing a framework that assesses technicians' prior learning against engineering learning outcomes and awards full or partial credit where it is earned. An AI-assisted credit-recognition tool is in early development.</dd></dl></article>
-<article class="area"><div class="mono num">02</div><h3>Technician-to-Engineer Pathways and TVET Systems</h3><dl>
-<dt>Problem</dt><dd>Vocational and academic education are often built as separate tracks, so few learners can cross from one to the other.</dd>
-<dt>Question</dt><dd>How do technicians, TVET institutions, universities, policymakers, and employers in Liberia and the United States view pathways from vocational to engineering education?</dd>
-<dt>Impact</dt><dd>Comparative qualitative studies in both countries, and an ASEE 2027 theory paper proposing <em>recontextualization</em> as a bridge between vocational and academic knowledge.</dd></dl></article>
-<article class="area"><div class="mono num">03</div><h3>Equity in Technical Education</h3><dl>
-<dt>Problem</dt><dd>Women's growing enrollment in TVET has not translated into equal representation among instructors, across training fields, or in leadership.</dd>
-<dt>Question</dt><dd>How have women's roles in vocational education developed, and what does real inclusion require?</dd>
-<dt>Impact</dt><dd>A Springer handbook chapter introducing <em>unequal inclusion</em> in Liberian TVET, informing policy that looks beyond enrollment numbers.</dd></dl></article>
-<article class="area"><div class="mono num">04</div><h3>Environmental Engineering</h3><dl>
-<dt>Problem</dt><dd>Cities need better data on how vegetation and water interact under heat and climate stress.</dd>
-<dt>Question</dt><dd>How does tree water use relate to groundwater, and how much does canopy cover change urban microclimates?</dd>
-<dt>Impact</dt><dd>Sap flow measurement of evapotranspiration for my MS research, a campus study of tree canopy and urban heat, and field monitoring of wetlands, urban lakes, and microforests in South Florida.</dd></dl></article>
 </div>
-</div>
-</section>
-
-<section id="journey" class="tint" aria-labelledby="journey-h">
-<div class="wrap g2">
-<div><p class="kicker">Professional journey</p><h2 id="journey-h">I have crossed the line I now study.</h2></div>
-<ol class="journey">
-<li><span class="when">2018</span><div><h3>Engineering foundations</h3><p>BSc in Mining Engineering, University of Liberia.</p></div></li>
-<li><span class="when">2022</span><div><h3>Technical training</h3><p>Craft Certificate in Machining, Mopani Central Training Center, Zambia.</p></div></li>
-<li><span class="when">2019–2025</span><div><h3>Teaching technicians</h3><p>Taught physics, mathematics, STEM foundations, and competency-based machining to TVET learners in Monrovia; completed Advanced TVET Teacher Training at Booker Washington Institute.</p></div></li>
-<li><span class="when">2023–2025</span><div><h3>Workforce development and program leadership</h3><p>Led monitoring, evaluation, and proposal development for donor-funded education, workforce, and health programs in Liberia.</p></div></li>
-<li><span class="when">2023</span><div><h3>Project management</h3><p>MBA in Project Management, University of Zambia; PMP® certification; PMI Authorized Training Partner Instructor.</p></div></li>
-<li><span class="when">2025–now</span><div><h3>Engineering education research</h3><p>PhD in Engineering and Computing Education at FIU; Graduate Research Assistant on Credit for Prior Learning policy research and NSF proposal development.</p></div></li>
-<li><span class="when">Now</span><div><h3>Environmental engineering</h3><p>MS in Environmental Engineering at FIU, researching evapotranspiration, groundwater, and urban heat.</p></div></li>
+<ol class="flow reveal" aria-label="RISE pathway">
+<li>Technical Experience</li>
+<li>Competency Assessment</li>
+<li>Academic Recontextualization</li>
+<li>Institutional Credit Evaluation</li>
+<li>Engineering Education</li>
 </ol>
 </div>
 </section>
 
-<section id="publications" class="white" aria-labelledby="pubs-h">
-<div class="wrap g2">
-<div><p class="kicker">Selected publications</p><h2 id="pubs-h">Publications &amp; presentations</h2></div>
-<ol class="pubs">
-{% for p in site.posts %}{% if p.kind == "Paper" or p.kind == "Talk" %}
-<li>
-<div class="meta">{% include when.html p=p %} · {% include kind.html k=p.kind %}</div>
-<p class="cite">{% if p.authors and p.authors != "" %}{{ p.authors | escape }} ({% include when.html p=p %}). {% endif %}<a class="cite-title" href="{{ p.url | relative_url }}">{{ p.title | escape }}.</a>{% if p.venue and p.venue != "" %} {{ p.venue | escape }}{% endif %}</p>
-{% if p.summary and p.summary != "" %}<p class="pub-sum">{{ p.summary | escape }}</p>{% endif %}
+<section id="rise-ai" class="sec">
+<div class="wrap">
+<div class="two">
+<div class="sec-head reveal"><p class="eyebrow">Proposed research initiative</p><h2>RISE AI: Intelligent Recognition of Technical Learning</h2></div>
+<div class="prose reveal">
+<p>RISE AI is a proposed research and development initiative investigating how artificial intelligence can support the assessment, validation, and recontextualization of technicians' competencies into engineering learning outcomes.</p>
+<p class="note"><strong>Status:</strong> proposed, not an operational platform. RISE AI would not award credit. Faculty retain full authority over credit decisions, and the research centers assessment validity, transparency, and institutional oversight.</p>
+</div>
+</div>
+<div class="ai-flow reveal">
+<ol class="ai-steps" role="tablist" aria-label="RISE AI workflow">
+<li><button type="button" role="tab" aria-selected="true" aria-controls="ai-panel" data-i="0"><span>1</span>Technician credentials and experience</button></li>
+<li><button type="button" role="tab" aria-selected="false" aria-controls="ai-panel" data-i="1"><span>2</span>Evidence and portfolio analysis</button></li>
+<li><button type="button" role="tab" aria-selected="false" aria-controls="ai-panel" data-i="2"><span>3</span>Knowledge and practical competency assessment</button></li>
+<li><button type="button" role="tab" aria-selected="false" aria-controls="ai-panel" data-i="3"><span>4</span>Engineering learning outcome mapping</button></li>
+<li><button type="button" role="tab" aria-selected="false" aria-controls="ai-panel" data-i="4"><span>5</span>Competency gap identification</button></li>
+<li><button type="button" role="tab" aria-selected="false" aria-controls="ai-panel" data-i="5"><span>6</span>Faculty-validated credit recommendations</button></li>
+<li><button type="button" role="tab" aria-selected="false" aria-controls="ai-panel" data-i="6"><span>7</span>Personalized engineering education pathways</button></li>
+</ol>
+<div class="ai-panel" id="ai-panel" role="tabpanel" aria-live="polite">
+<p class="ai-step-n">Step 1 of 7</p>
+<h3 class="ai-title">Technician credentials and experience</h3>
+<p class="ai-text">The learner brings certificates, licenses, training records, and descriptions of work experience, the starting point for recognizing what they already know.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="environment" class="sec tint">
+<div class="wrap two">
+<div class="sec-head reveal"><p class="eyebrow">Environmental engineering</p><h2>Water, trees, and resilient cities</h2>
+<ul class="env-list">
+<li>Urban hydrology and stormwater management</li>
+<li>Green infrastructure</li>
+<li>Urban heat mitigation</li>
+<li>Tree canopy and microclimate research</li>
+<li>Evapotranspiration and sap flow</li>
+<li>Water quality and environmental chemistry</li>
+<li>Climate-resilient urban development</li>
+</ul>
+</div>
+<div class="env-feature reveal">
+<figure><img src="{{ '/assets/uploads/field-wetland-sampling.jpg' | relative_url }}" alt="Anderson Keah sampling water from a wetland boardwalk" loading="lazy"></figure>
+<div class="prose">
+<p>For my MS research, I use sap flow sensors to measure tree water use and estimate evapotranspiration, and examine how evapotranspiration relates to groundwater. I am also running a comparative study of urban heat and tree canopy cover on FIU's Modesto A. Maidique Campus, and have taken part in field monitoring of coastal wetlands, urban lakes, and urban microforests in South Florida.</p>
+<p><a class="textlink" href="https://arcg.is/0vSDa42" target="_blank" rel="noopener">Urban heat and tree canopy StoryMap →</a> &nbsp; <a class="textlink" href="#news" data-jump="Field">Field activities →</a></p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="projects" class="sec">
+<div class="wrap">
+<div class="sec-head center reveal"><p class="eyebrow">Projects</p><h2>Research projects</h2></div>
+<div class="projects">
+{% for pr in site.data.projects %}
+<details class="project reveal">
+<summary><span class="p-area">{{ pr.area }}</span><span class="p-title">{{ pr.title }}</span><span class="badge">{{ pr.status }}</span></summary>
+<dl>
+<dt>Background</dt><dd>{{ pr.background }}</dd>
+<dt>Objectives</dt><dd>{{ pr.objectives }}</dd>
+<dt>Methodology</dt><dd>{{ pr.methods }}</dd>
+<dt>Expected contributions</dt><dd>{{ pr.contributions }}</dd>
+</dl>
+{% if pr.link %}<p><a class="textlink" href="{{ pr.link }}" target="_blank" rel="noopener">{{ pr.link_label }} →</a></p>{% endif %}
+</details>
+{% endfor %}
+</div>
+</div>
+</section>
+
+<section id="publications" class="sec tint">
+<div class="wrap">
+<div class="sec-head center reveal"><p class="eyebrow">Publications</p><h2>Publications and scholarly activities</h2></div>
+<div class="chips center" role="group" aria-label="Filter publications">
+<button class="chip" type="button" data-pf="All" aria-pressed="true">All</button>
+<button class="chip" type="button" data-pf="Journal Articles" aria-pressed="false">Journal Articles</button>
+<button class="chip" type="button" data-pf="Conference Papers" aria-pressed="false">Conference Papers</button>
+<button class="chip" type="button" data-pf="Book Chapters" aria-pressed="false">Book Chapters</button>
+<button class="chip" type="button" data-pf="Research in Progress" aria-pressed="false">Research in Progress</button>
+<button class="chip" type="button" data-pf="Conference Presentations" aria-pressed="false">Conference Presentations</button>
+<button class="chip" type="button" data-pf="Invited Talks" aria-pressed="false">Invited Talks</button>
+</div>
+<ol class="publist" id="publist">
+{% for p in site.posts %}{% if p.category and p.category != "" %}
+<li class="pub" data-cat="{{ p.category }}">
+<div class="pub-meta"><span>{{ p.category }}</span><span class="status">{{ p.status }}</span><span>{% include when.html p=p %}</span></div>
+<h3><a href="{{ p.url | relative_url }}">{{ p.title | escape }}</a></h3>
+<p class="pub-auth">{{ p.authors | escape }}</p>
+<p class="pub-venue">{{ p.venue | escape }}</p>
+{% if p.summary and p.summary != "" %}<p class="pub-abs">{{ p.summary | escape }}</p>{% endif %}
 {% include links.html p=p %}
 </li>
 {% endif %}{% endfor %}
+{% for r in site.data.inprogress %}
+<li class="pub" data-cat="Research in Progress">
+<div class="pub-meta"><span>Research in Progress</span><span class="status">{{ r.status }}</span></div>
+<h3>{{ r.title }}</h3>
+<p class="pub-auth">{{ r.authors }}</p>
+<p class="pub-venue">{{ r.venue }}</p>
+<p class="pub-abs">{{ r.summary }}</p>
+</li>
+{% endfor %}
+</ol>
+<p class="empty" id="pub-empty" hidden>No entries in this category yet.</p>
+</div>
+</section>
+
+<section id="teaching" class="sec">
+<div class="wrap">
+<div class="two">
+<div class="sec-head reveal"><p class="eyebrow">Teaching</p><h2>My Teaching Philosophy</h2></div>
+<div class="prose reveal">
+<p>I believe education should connect theoretical knowledge with practical experience, encourage critical thinking, and create meaningful pathways for learners from diverse educational and professional backgrounds.</p>
+<p>My teaching approach emphasizes experiential learning, problem-based learning, competency development, interdisciplinary collaboration, and the application of engineering principles to real-world challenges.</p>
+</div>
+</div>
+<div class="teach-grid">
+<div class="tblock reveal"><h3>Teaching experience</h3><ul>
+<li><strong>Teaching Assistant</strong>, EGS 2053 Foundations of Interdisciplinary Engineering, Florida International University (Fall 2026)</li>
+<li><strong>TVET Trainer</strong>, Monrovia Vocational Training Center, Liberia (2023–2025)</li>
+<li><strong>Instructor</strong>, Monrovia College of Industrial &amp; Vocational Institute, Liberia (2019–2024)</li>
+<li><strong>PMI Authorized Training Partner Instructor</strong></li>
+</ul></div>
+<div class="tblock reveal"><h3>Courses supported or taught</h3><ul>
+<li>EGS 2053 Foundations of Interdisciplinary Engineering (FIU)</li>
+<li>EGN 1008C Introduction to Engineering (FIU), session on project management and teams</li>
+<li>Physics, algebra, geometry, and STEM foundations for technical learners</li>
+<li>Competency-based machining: bench work, drilling, and lathe operation</li>
+</ul></div>
+<div class="tblock reveal"><h3>Curriculum development</h3><ul>
+<li>Prepared teaching materials for first-year engineering design in EGS 2053</li>
+<li>Developed a capstone session on project management and team building for EGN 1008C</li>
+<li>Prepared a project management lesson on initiation and planning for first-year engineering students at Miami Dade College</li>
+</ul></div>
+<div class="tblock reveal"><h3>Assessment approaches</h3><ul>
+<li>Rubric-based assessment and support for rubric development</li>
+<li>Formative feedback on problem scoping, design requirements, and prototypes</li>
+<li>Competency-based assessment of practical skills in TVET workshops</li>
+</ul></div>
+<div class="tblock reveal"><h3>Student mentorship</h3><ul>
+<li>Guiding first-year engineering student teams through the design process</li>
+<li>Coaching technical trainees in Liberia from demonstration to independent practice</li>
+</ul></div>
+</div>
+</div>
+</section>
+
+<section id="background" class="sec tint">
+<div class="wrap two">
+<div class="sec-head reveal"><p class="eyebrow">Background</p><h2>Academic and professional timeline</h2><p class="legend"><span class="badge">In progress</span> <span class="badge done">Completed</span></p></div>
+<ol class="timeline reveal">
+<li><span class="when">Present</span><div><h3>Ph.D., Engineering and Computing Education <span class="badge">In progress</span></h3><p>Florida International University</p></div></li>
+<li><span class="when">Present</span><div><h3>M.S., Environmental Engineering <span class="badge">In progress</span></h3><p>Florida International University</p></div></li>
+<li><span class="when">2025–now</span><div><h3>Graduate Research Assistant</h3><p>Florida International University: Credit for Prior Learning policy research, research syntheses, and NSF proposal development</p></div></li>
+<li><span class="when">Fall 2026</span><div><h3>Teaching Assistant</h3><p>EGS 2053 Foundations of Interdisciplinary Engineering, Florida International University</p></div></li>
+<li><span class="when">2024</span><div><h3>Advanced TVET Teacher Training Certificate <span class="badge done">Completed</span></h3><p>Booker Washington Institute, Liberia</p></div></li>
+<li><span class="when">2019–2025</span><div><h3>Technical and vocational education teaching</h3><p>Monrovia College of Industrial &amp; Vocational Institute and Monrovia Vocational Training Center, Liberia</p></div></li>
+<li><span class="when">2023–2025</span><div><h3>Program leadership</h3><p>Program Coordinator (Lutheran Church in Liberia, EpiC/PEPFAR) and Program and MEAL Officer (Rural Integrated Center for Community Empowerment)</p></div></li>
+<li><span class="when">2023</span><div><h3>MBA, Project Management <span class="badge done">Completed</span></h3><p>University of Zambia</p></div></li>
+<li><span class="when">—</span><div><h3>Project Management Professional (PMP®) <span class="badge done">Completed</span></h3><p>Project Management Institute</p></div></li>
+<li><span class="when">2022</span><div><h3>Craft Certificate in Machining <span class="badge done">Completed</span></h3><p>Mopani Central Training Center, Zambia</p></div></li>
+<li><span class="when">2018</span><div><h3>B.Sc., Mining Engineering <span class="badge done">Completed</span></h3><p>University of Liberia</p></div></li>
+<li><span class="when">Service</span><div><h3>Professional leadership and service</h3><p>Peer Reviewer, ASEE (8 paper reviews, 2026–2027) · Vice President for Membership, PMI Liberia Chapter · Associate Member, Sigma Xi</p></div></li>
 </ol>
 </div>
 </section>
 
-<section id="teaching" aria-labelledby="teach-h">
-<div class="wrap g2">
-<div><p class="kicker">Teaching philosophy</p><h2 id="teach-h">Engineers learn by building, testing, and reflecting.</h2></div>
-<div class="prose">
-<p>I teach the way I learned: by doing. In first-year engineering design at FIU, I guide student teams through problem scoping, stakeholder analysis, prototyping, and iteration, giving feedback that helps them reason like engineers rather than simply complete assignments.</p>
-<p>Years of teaching technicians in Liberia taught me that every learner arrives with knowledge worth building on. I bring project management into the classroom so students learn to plan, communicate, and work as teams, which is how engineering gets done.</p>
-<p class="small-note">Courses supported: EGS 2053 Foundations of Interdisciplinary Engineering · EGN 1008C Introduction to Engineering (guest session on project management and teams)</p>
+<section id="global" class="sec">
+<div class="wrap two">
+<div class="sec-head reveal"><p class="eyebrow">Global perspective</p><h2>Research across the United States and Liberia</h2></div>
+<div class="reveal">
+<div class="prose"><p>My work moves between two systems. In Liberia, I taught technicians, led workforce programs, and now study how TVET graduates could move into engineering degrees. In the United States, I study how engineering programs recognize prior learning. My training in Zambia added a regional view of technical education and project management in Sub-Saharan Africa. I am interested in connecting engineering education, workforce development, and sustainable development across different institutional, economic, and geographical contexts.</p></div>
+<svg class="geo" viewBox="0 0 600 260" role="img" aria-label="Map showing Miami, Florida, Monrovia, Liberia, and Zambia connected by research and training">
+<g class="grid"><path d="M0 65H600M0 130H600M0 195H600M100 0V260M200 0V260M300 0V260M400 0V260M500 0V260"/></g>
+<path class="arc" d="M150 92 Q 260 20 355 128"/>
+<path class="arc" d="M355 128 Q 400 120 432 172"/>
+<circle class="pt" cx="150" cy="92" r="6"/><circle class="pt" cx="355" cy="128" r="6"/><circle class="pt" cx="432" cy="172" r="6"/>
+<text x="150" y="118" text-anchor="middle">Miami, FL</text>
+<text x="352" y="152" text-anchor="middle">Monrovia, Liberia</text>
+<text x="452" y="200" text-anchor="middle">Zambia</text>
+</svg>
 </div>
 </div>
 </section>
 
-<section id="activity" class="tint">
+<section id="news" class="sec tint">
 <div class="wrap">
-<div class="feed-head"><div><p class="kicker">Latest news</p><h2>Activity</h2></div></div>
-<div class="chips" role="group" aria-label="Filter activity">
+<div class="sec-head center reveal"><p class="eyebrow">Latest</p><h2>News and activity</h2></div>
+<div class="chips center" role="group" aria-label="Filter activity">
 <button class="chip" type="button" data-filter="All" aria-pressed="true">All</button>
 <button class="chip" type="button" data-filter="Teaching" aria-pressed="false">Teaching</button>
 <button class="chip" type="button" data-filter="Paper" aria-pressed="false">Papers</button>
@@ -134,8 +286,7 @@ layout: default
 <div class="meta">{% include kind.html k=p.kind %} · {% include when.html p=p %}</div>
 <h3><a href="{{ p.url | relative_url }}">{{ p.title | escape }}</a></h3>
 {% if p.venue and p.venue != "" %}<p class="venue">{{ p.venue | escape }}</p>{% endif %}
-{% assign s = summary | strip_html | strip %}{% if s != "" %}<p class="ptext">{{ s | truncatewords: 32 }}</p>{% endif %}
-{% include links.html p=p %}
+{% assign s = summary | strip_html | strip %}{% if s != "" %}<p class="ptext">{{ s | truncatewords: 28 }}</p>{% endif %}
 </div>
 </article>
 {% endfor %}
@@ -145,28 +296,25 @@ layout: default
 </div>
 </section>
 
-<section id="collaborate" class="tint" aria-labelledby="collab-h">
-<div class="wrap g2">
-<div><p class="kicker">Collaborate</p><h2 id="collab-h">Let's build better pathways together.</h2></div>
-<div class="prose">
-<p>I welcome collaboration with:</p>
-<ul class="collab">
-<li><strong>Researchers</strong> studying Credit for Prior Learning, technician pathways, TVET, or engineering workforce development</li>
-<li><strong>Institutions and community colleges</strong> designing articulation agreements or credit-recognition processes</li>
-<li><strong>Foundations and funders</strong> supporting workforce equity and access to engineering</li>
-<li><strong>Policymakers and TVET agencies</strong> in the United States, Liberia, and across Sub-Saharan Africa</li>
-<li><strong>Industry partners</strong> looking to grow technical talent into engineering roles</li>
-</ul>
-<p>I bring comparative policy analysis, qualitative and mixed-methods research, grant development experience, and on-the-ground knowledge of TVET systems in West Africa.</p>
-<p class="upcoming"><span class="mono">Upcoming</span> Presenting at the Non-degree Credentials Research Network (NCRN) Open Forum, December 17, 2026.</p>
+<section id="contact" class="sec contact">
+<div class="wrap two">
+<div class="sec-head reveal"><p class="eyebrow gold">Collaborate</p><h2>Let's Build Meaningful Research Partnerships.</h2>
+<p class="lead">I welcome opportunities to collaborate with researchers, educational institutions, industry partners, workforce development organizations, and policymakers interested in engineering education, technical education, educational innovation, and environmental sustainability.</p>
+<p class="lead"><a class="textlink light" href="mailto:{{ site.email }}">{{ site.email }}</a></p>
 </div>
+<form class="cform reveal" action="https://formsubmit.co/{{ site.email }}" method="POST">
+<input type="hidden" name="_subject" value="New message from andersonkeahsr.com">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_next" value="{{ site.url }}/?sent=1#contact">
+<input type="text" name="_honey" class="vh" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="field"><label for="c-name">Name</label><input id="c-name" name="name" type="text" required autocomplete="name"></div>
+<div class="field"><label for="c-inst">Institution</label><input id="c-inst" name="institution" type="text" autocomplete="organization"></div>
+<div class="field"><label for="c-email">Email</label><input id="c-email" name="email" type="email" required autocomplete="email"></div>
+<div class="field"><label for="c-int">Collaboration interest</label><select id="c-int" name="interest">
+<option>Research collaboration</option><option>Speaking or guest lecture</option><option>Institutional or policy partnership</option><option>Industry or workforce partnership</option><option>Student inquiry</option><option>Other</option></select></div>
+<div class="field"><label for="c-msg">Message</label><textarea id="c-msg" name="message" rows="5" required></textarea></div>
+<button class="btn solid" type="submit">Send message</button>
+<p class="form-ok" id="form-ok" hidden role="status">Thank you. Your message was sent.</p>
+</form>
 </div>
 </section>
-
-<div class="creds"><div class="wrap mono">
-<span>PMP®, Project Management Institute</span>
-<span>PMI Authorized Training Partner Instructor</span>
-<span>Peer Reviewer, ASEE (8 paper reviews, 2026–2027)</span>
-<span>VP for Membership, PMI Liberia Chapter</span>
-<span>Associate Member, Sigma Xi</span>
-</div></div>
