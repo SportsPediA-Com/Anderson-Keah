@@ -28,6 +28,8 @@ content:
               label: Paper / Publication
             - value: Talk
               label: Talk / Presentation
+            - value: Field
+              label: Field activity
             - value: Grant
               label: Grant
             - value: Service
