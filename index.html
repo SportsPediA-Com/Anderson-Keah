@@ -3,28 +3,22 @@ layout: default
 ---
 {% assign hs = site.data.profile.headshot | default: "" | strip %}
 {% assign cv = site.data.profile.cv | default: "" | strip %}
-<div class="wrap hero" id="top">
-<div>
+<section class="cover" id="top">
+<div class="wrap cover-in">
+<div class="cover-text">
 <p class="kicker">PhD · Engineering &amp; Computing Education · MS · Environmental Engineering · FIU</p>
 <h1>Opening the road from technician to engineer.</h1>
-<p class="lede">I study technician-to-engineer pathways and Credit for Prior Learning in engineering education, with an emphasis on equity, institutional policy, and workforce-aligned curriculum design. In environmental engineering, I use sap flow sensors to measure evapotranspiration and examine its relationship with groundwater. I bring a machinist's training, a mining engineer's degree, and six years of TVET teaching and program leadership in Liberia to this work.</p>
+<p class="lede">I study technician-to-engineer pathways and Credit for Prior Learning in engineering education, with an emphasis on equity, institutional policy, and workforce-aligned curriculum design. In environmental engineering, I use sap flow sensors to measure evapotranspiration and examine its relationship with groundwater.</p>
 <div class="btns">
 <a class="btn solid" href="mailto:{{ site.email }}">Email me</a>
 <a class="btn" href="{{ site.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>
 {% if cv != "" %}<a class="btn" href="{{ cv | relative_url }}" download>Download CV</a>{% endif %}
 </div>
 </div>
-<div>
-<div class="mosaic">
-<figure class="m-main"><img src="{{ '/assets/uploads/hero-main.jpg' | relative_url }}" alt="Anderson Keah presenting a lecture on prototyping in EGS 2053"><figcaption>Teaching · EGS 2053</figcaption></figure>
-<figure class="m-tile"><img src="{{ '/assets/uploads/hero-mentoring.jpg' | relative_url }}" alt="Anderson Keah mentoring a student"></figure>
-<figure class="m-tile"><img src="{{ '/assets/uploads/hero-discussion.jpg' | relative_url }}" alt="Anderson Keah directing a class activity"></figure>
-<figure class="m-tile"><img src="{{ '/assets/uploads/hero-feedback.jpg' | relative_url }}" alt="Anderson Keah reviewing a student's work"></figure>
-<figure class="m-tile"><img src="{{ '/assets/uploads/hero-field.jpg' | relative_url }}" alt="Anderson Keah collecting samples in a wetland"><figcaption>Field</figcaption></figure>
+<img class="cover-strip" src="{{ '/assets/uploads/hero-strip.png' | relative_url }}" alt="Research poster: TVET to technician, an AI credit agent that maps technical skills to engineering learning outcomes, and sap flow measurement of evapotranspiration and groundwater">
+<img class="cover-portrait" src="{{ '/assets/uploads/hero-portrait.png' | relative_url }}" alt="Portrait of Anderson Keah, Sr.">
 </div>
-<p class="caption mono">Graduate Research Assistant, Florida International University, Miami</p>
-</div>
-</div>
+</section>
 
 <div class="creds"><div class="wrap mono">
 <span>PMP®, Project Management Institute</span>
@@ -33,6 +27,19 @@ layout: default
 <span>VP for Membership, PMI Liberia Chapter</span>
 <span>Associate Member, Sigma Xi</span>
 </div></div>
+
+<section class="gallery" aria-labelledby="gal-h">
+<div class="wrap g2">
+<div><h2 id="gal-h">In the classroom and the field</h2><p class="side-note">Teaching first-year engineering design at FIU, and collecting field data for my environmental engineering research.</p></div>
+<div class="mosaic">
+<figure class="m-main"><img src="{{ '/assets/uploads/hero-main.jpg' | relative_url }}" alt="Anderson Keah presenting a lecture on prototyping in EGS 2053"><figcaption>Teaching · EGS 2053</figcaption></figure>
+<figure class="m-tile"><img src="{{ '/assets/uploads/hero-mentoring.jpg' | relative_url }}" alt="Anderson Keah mentoring a student"></figure>
+<figure class="m-tile"><img src="{{ '/assets/uploads/hero-discussion.jpg' | relative_url }}" alt="Anderson Keah directing a class activity"></figure>
+<figure class="m-tile"><img src="{{ '/assets/uploads/hero-feedback.jpg' | relative_url }}" alt="Anderson Keah reviewing a student's work"></figure>
+<figure class="m-tile"><img src="{{ '/assets/uploads/hero-field.jpg' | relative_url }}" alt="Anderson Keah collecting samples in a wetland"><figcaption>Field</figcaption></figure>
+</div>
+</div>
+</section>
 
 <section id="about">
 <div class="wrap g2">
