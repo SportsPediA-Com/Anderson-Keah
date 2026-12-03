@@ -10,4 +10,5 @@ link_label: ""
 image: ""
 image_alt: ""
 pdf: ""
+summary: "Examines what it takes to sustain TVET initiatives across African education systems."
 ---

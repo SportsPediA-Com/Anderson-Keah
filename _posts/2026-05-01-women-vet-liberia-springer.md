@@ -10,5 +10,6 @@ link_label: "Read the chapter"
 image: "/assets/uploads/springer-vet-women-handbook.jpg"
 image_alt: "Cover of the Springer Handbook on the History of Vocational Education and Training for Women"
 pdf: ""
+summary: "Traces women's roles in Liberian TVET across three historical turning points and introduces the concept of unequal inclusion."
 ---
 This chapter traces how women have taken part in Liberia's technical and vocational education as learners, instructors, and institutional leaders, across three turning points: early institutionalization, conflict and post-conflict reintegration, and recent modernization. Drawing on historical records, policy documents, and sector reports, it shows that women's growing enrollment has not been matched by their representation among teachers, across training fields, or in leadership. We describe this pattern as unequal inclusion and argue that equity in TVET has to be measured beyond enrollment.
