@@ -1,8 +1,8 @@
 ---
 title: "Teaching demonstration on project management in EGS 6055"
 kind: Teaching
-date: 2026-10-20
-date_label: "Fall 2026"
+date: 2026-04-15
+date_label: "Spring 2026"
 venue: "EGS 6055 Foundations of Engineering and Computing Teaching and Learning, Florida International University"
 image: "/assets/uploads/pm-lecture-life-cycle.jpg"
 image_alt: "Anderson Keah teaching the project life cycle during a class teaching demonstration at FIU"
