@@ -258,3 +258,8 @@ header.top{position:sticky;top:0;z-index:50;background:rgba(250,247,240,.94);bac
 .badges .badge-text{display:flex;align-items:center;justify-content:center;width:120px;height:120px;border-radius:50%;border:3px solid var(--forest2);font:700 30px var(--serif);color:var(--forest);background:var(--tint)}
 @media (max-width:1080px){.badges{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:520px){.badges{grid-template-columns:1fr}}
+/* Show whole photos instead of cropping */
+.post .pimg{aspect-ratio:4/3;background:#E9E4D8}
+.post .pimg img{object-fit:contain}
+.ptext.big .photo-grid img{object-fit:contain;background:#E9E4D8}
+.env-feature img{object-fit:contain;background:#E9E4D8}
