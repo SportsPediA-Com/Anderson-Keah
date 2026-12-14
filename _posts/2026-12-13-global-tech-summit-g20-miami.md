@@ -2,7 +2,7 @@
 title: "Global Tech Summit, on the Sidelines of the G20 in Miami"
 kind: News
 date: 2026-12-13
-date_label: "December 2026"
+date_label: "December 13, 2026"
 authors: ""
 venue: "Global Tech Summit, on the sidelines of G20 Miami"
 link: "https://lnkd.in/e-V-Zk5A"
