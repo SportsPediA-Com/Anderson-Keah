@@ -7,6 +7,7 @@ authors: ""
 venue: "Rural Integrated Center for Community Empowerment (RICCE), proposal to the U.S. Forest Service"
 summary: "Proposal to restore up to 10 hectares of degraded land in the East Nimba Nature Reserve through community-run indigenous tree nurseries and fire management."
 status: "Proposal"
+pdf: "/assets/uploads/RICCE-ENNR-Restoration-Proposal-USFS-2024.pdf"
 ---
 The East Nimba Nature Reserve (ENNR) in northeastern Liberia covers 13,569 hectares of the Mount Nimba range in the Upper Guinean Forest biodiversity hotspot. It is a Key Biodiversity Area and an Alliance for Zero Extinction site, home to critically endangered species such as the Mount Nimba viviparous toad and the Nimba otter shrew. Decades of mining, logging, poaching and seasonal bush fires have degraded its forest edges.
 
@@ -24,3 +25,5 @@ This RICCE proposal to the U.S. Forest Service set out a one-year project, from 
 **Monitoring and evaluation** would track hectares restored, the one-year survival rate of planted trees, the number of people trained, the functioning of savings groups and changes in local biodiversity.
 
 The proposal contributes to Liberia's Land Degradation Neutrality targets and to SDG 15.3: restoring degraded land and soil.
+
+**Project document:** [Full proposal to the U.S. Forest Service (PDF)](/assets/uploads/RICCE-ENNR-Restoration-Proposal-USFS-2024.pdf)
