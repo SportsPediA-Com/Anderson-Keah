@@ -268,3 +268,12 @@ header.top{position:sticky;top:0;z-index:50;background:rgba(250,247,240,.94);bac
 #environment .eyebrow{color:#1E5140}
 #environment .env-list li::before{background:#2E6B4F}
 .hero h1{color:var(--forest)}
+
+/* fundraiser */
+.support-card{background:var(--forest);color:#fff;border-radius:10px;padding:36px 40px;border-top:4px solid var(--gold)}
+.support-card h2{color:#fff;margin:.3em 0 .5em}
+.support-card p{color:#DCE3EC;line-height:1.65}
+.support-card .eyebrow{color:#E7D7A8}
+.support-card .btn{border-color:rgba(255,255,255,.6);color:#fff}
+.support-card .gold-btn{background:var(--gold);border-color:var(--gold);color:#14284B}
+@media(max-width:640px){.support-card{padding:26px 20px}}
