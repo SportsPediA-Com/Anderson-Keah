@@ -1,5 +1,5 @@
 ---
-title: "AI Technician Workforce Demand and Community College Curriculum Development: A Systematic Secondary Analysis of Maryland's Eastern Shore"
+title: "AI Technician Workforce Demand and Community College Curriculum Development: A Systematic Mixed-Methods Analysis of Maryland's Eastern Shore"
 kind: Paper
 date: 2026-12-20
 date_label: "2026"
@@ -8,7 +8,7 @@ authors: "Adeniranye, D. I., Berhane, B. T., & Keah, A."
 link: "https://doi.org/10.21061/jcte.554"
 link_label: "Read the article"
 pdf: "/assets/uploads/Adeniranye-Berhane-Keah-2026-JCTE-AI-Technician-Workforce.pdf"
-summary: "A systematic secondary analysis of 32 federal, academic, industry and regional sources on demand for AI technicians and what it means for community college curriculum."
+summary: "A systematic mixed-methods analysis of 32 federal, academic, industry and regional sources on demand for AI technicians and what it means for community college curriculum."
 category: "Journal Articles"
 status: "Published"
 ---
@@ -20,7 +20,7 @@ Manufacturing and engineering employers are adopting artificial intelligence fas
 
 **How**
 
-We conducted a systematic secondary analysis of 32 federal, academic, industry and regional documents published between 2020 and 2025, appraised with an 18-point quality rubric. Two analysts coded the full corpus independently (93.97% agreement; Cohen's kappa = 0.87).
+We conducted a systematic mixed-methods analysis of 32 federal, academic, industry and regional documents published between 2020 and 2025, appraised with an 18-point quality rubric. Two analysts coded the full corpus independently (93.97% agreement; Cohen's kappa = 0.87).
 
 **Key findings**
 
